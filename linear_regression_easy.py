@@ -2,7 +2,7 @@
 """
 Created on Sat Oct 25 10:25:35 2025
 
-@author: bless
+@author: Chidera
 """
 
 # ✅ Best-practice example for the Iris dataset

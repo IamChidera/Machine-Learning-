@@ -2,7 +2,7 @@
 """
 Created on Fri Oct 24 17:41:25 2025
 
-@author: bless
+@author: Chidera
 """
 HouseSize,Price
 750,150000

@@ -2,7 +2,7 @@
 """
 Created on Sat Oct 25 10:26:04 2025
 
-@author: bless
+@author: Chidera
 """
 import numpy as np
 from sklearn.datasets import load_iris
